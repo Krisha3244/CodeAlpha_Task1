@@ -1,17 +1,12 @@
 #include <stdio.h>
-
 int main() {
     float num1, num2, result;
     int choice;
-
-    // Input numbers
     printf("Enter first number: ");
     scanf("%f", &num1);
-
     printf("Enter second number: ");
     scanf("%f", &num2);
-
-    // Menu for operations
+    
     printf("\nChoose an operation:\n");
     printf("1. Addition\n");
     printf("2. Subtraction\n");
@@ -19,8 +14,7 @@ int main() {
     printf("4. Division\n");
     printf("Enter your choice (1-4): ");
     scanf("%d", &choice);
-
-    // Switch case
+    
     switch(choice) {
         case 1:
             result = num1 + num2;
